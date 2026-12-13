@@ -37,7 +37,12 @@ try {
     return
   }
   git -c user.name="guioa" -c user.email="guioa@users.noreply.github.com" commit -m $Mensagem -q
+  $anterior = $ErrorActionPreference
+  $ErrorActionPreference = "Continue"
   git push origin main 2>&1 | Out-Null
+  $codigo = $LASTEXITCODE
+  $ErrorActionPreference = $anterior
+  if ($codigo -ne 0) { throw "Falha ao publicar: git push retornou $codigo." }
   Write-Host "Publicado. Em cerca de 1 minuto: https://guioa.github.io/caxias/"
 } finally {
   Pop-Location
