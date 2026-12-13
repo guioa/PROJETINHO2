@@ -35,17 +35,17 @@ Galeria com os cinco: https://guioa.github.io/caxias/
 
 > Oi! Tudo bem? Sou [SEU NOME], faço sites pra negócios de Caxias.
 >
-> A Dom tem 4,8 no Google com 288 avaliações — isso é mais que muita barbearia grande daqui. E o Instagram de vocês mostra um acabamento que dá pra ver que é cuidado.
+> Vi a Dom no Google — 4,8 com 288 avaliações — e o Instagram de vocês mostra bem o cuidado com o acabamento. Também vi que a agenda fica no Linktree.
 >
-> Só tem um buraco: quem pesquisa "barbearia Santa Catarina" cai na ficha do Google e não acha site nenhum, nem um botão pra agendar. Aí fecha e vai na próxima.
+> Procurei um site de vocês e não encontrei. Quem chega pela busca acaba vendo só a ficha do Google — não encontra uma página com os serviços explicados e um botão que leve direto pro WhatsApp.
 >
-> Eu já montei a prévia do site da Dom com as fotos de vocês e botão que abre o WhatsApp com "quero agendar" já escrito. Ficou no preto e dourado de vocês.
+> Montei uma prévia do site da Dom com as fotos de vocês e o botão que já abre a conversa com "quero agendar" escrito. Ficou no preto e dourado de vocês.
 >
-> Tô fechando 5 sites aqui em Caxias esse mês. O da Dom fica R$ 250 (o normal é R$ 350), no ar em 3 dias e você só paga depois de aprovar.
+> Se quiser, te mando o link pra dar uma olhada — sem compromisso.
 >
-> Te mando o link agora?
+> Se gostar, o site fica R$ 250 — pagamento único — e entra no ar em 3 dias.
 
-**Tática:** prova social (4,8/288) + problema concreto (some no Google) + solução já pronta (prévia) + preço ancorado + risco zero + pergunta fechada.
+**Tática:** conversa em vez de cobrança: elogio específico, um detalhe real do negócio (Linktree), o problema entra como observação ("não encontrei") e o pedido é só olhar a prévia.
 
 ---
 

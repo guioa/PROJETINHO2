@@ -13,13 +13,15 @@ Antes de enviar, confirme duas coisas:
 
 > Oi! Tudo bem? Meu nome é [SEU NOME] e eu monto sites para negócios de Caxias.
 >
-> Achei a Dom no Google — 4,8 com 288 avaliações é difícil de achar em barbearia — e o Instagram de vocês mostra bem o cuidado com o acabamento.
+> Vi a Dom no Google — 4,8 com 288 avaliações — e o Instagram de vocês mostra bem o cuidado com o acabamento.
 >
-> Fiz uma prévia de site pra Dom, com as fotos de vocês e um botão que já abre o WhatsApp com a mensagem de agendamento pronta. Posso te mandar o link pra dar uma olhada?
+> Procurei um site de vocês e não encontrei. Quem chega pela busca vê só a ficha do Google — não encontra uma página com os serviços e um botão direto pro WhatsApp.
 >
-> Fica entre R$ 250 e R$ 350, pagamento único.
+> Fiz uma prévia do site com as fotos de vocês e o botão já com a mensagem de agendamento pronta. Posso te mandar o link pra dar uma olhada? Sem compromisso.
+>
+> Se gostar, fica R$ 250, pagamento único.
 
-**Por que funciona:** cita a nota (prova de que você olhou), elogia o trabalho e não o dono, e o pedido é só "posso te mandar o link?".
+**Por que funciona:** cita a nota (prova de que você olhou), elogia o trabalho e não o dono, e o pedido é só "posso te mandar o link?" — sem pressão.
 
 ---
 
