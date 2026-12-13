@@ -1,0 +1,207 @@
+# Sequência de venda — WhatsApp (pronta para enviar)
+
+Objetivo de cada mensagem: **fazer a pessoa responder**. A venda fecha na conversa, não na primeira mensagem.
+Nada aqui foi enviado. Copie, ajuste o que está entre `[ ]` e mande você mesmo.
+
+---
+
+## Antes de mandar (leia uma vez)
+
+1. **Sem link público, mande prints.** As prévias estão no seu computador. Ou você publica num endereço
+   (GitHub Pages/Netlify) e manda o link, ou manda 2–3 prints do site no WhatsApp — funciona quase igual.
+2. **Nunca mande o mesmo texto para os cinco.** O WhatsApp detecta disparo em massa e derruba o número.
+   As cinco mensagens abaixo já são diferentes entre si.
+3. **Ritmo:** 5 a 8 mensagens por dia, em horário comercial (9h–11h30 e 14h–18h). Nunca em lote de uma vez.
+4. **Só é verdade o que você for cumprir:** o preço, o prazo de 3 dias e a garantia de ajuste. Se mudar, mude no texto.
+5. **Áudio só depois que a pessoa responder.** No primeiro contato, texto.
+
+---
+
+## 1. Barbearia Dom — (54) 99198-2650
+
+> Oi! Tudo bem? Sou [SEU NOME], faço sites pra negócios de Caxias.
+>
+> A Dom tem 4,8 no Google com 288 avaliações — isso é mais que muita barbearia grande daqui. E o Instagram de vocês mostra um acabamento que dá pra ver que é cuidado.
+>
+> Só tem um buraco: quem pesquisa "barbearia Santa Catarina" cai na ficha do Google e não acha site nenhum, nem um botão pra agendar. Aí fecha e vai na próxima.
+>
+> Eu já montei a prévia do site da Dom com as fotos de vocês e botão que abre o WhatsApp com "quero agendar" já escrito. Ficou no preto e dourado de vocês.
+>
+> Tô fechando 5 sites aqui em Caxias esse mês. O da Dom fica R$ 250 (o normal é R$ 350), no ar em 3 dias e você só paga depois de aprovar.
+>
+> Te mando o link agora?
+
+**Tática:** prova social (4,8/288) + problema concreto (some no Google) + solução já pronta (prévia) + preço ancorado + risco zero + pergunta fechada.
+
+---
+
+## 2. JAPPA — (54) 99900-1460
+
+> Oi! Tudo bem? Sou [SEU NOME], faço sites pra negócios de Caxias.
+>
+> A JAPPA é 5,0 com 247 avaliações e trabalha com reconstrução capilar — que é justamente o serviço que a pessoa pesquisa antes de decidir. Só que no Google vocês aparecem só como "barbearia", sem explicar nada disso.
+>
+> Resultado: quem tem queda de cabelo e tá disposto a pagar por protocolo não te encontra. Vai no concorrente que aparece com site explicando.
+>
+> Eu montei a prévia do site da JAPPA explicando os tratamentos, com o botão de WhatsApp pra avaliação já com a mensagem pronta.
+>
+> Tô fechando 5 sites em Caxias esse mês: R$ 250 (normal R$ 350), 3 dias pra ficar no ar, pagamento só depois de aprovar.
+>
+> Quer ver como ficou?
+
+**Tática:** posiciona o serviço de maior ticket (reconstrução) e mostra o custo de não ter site — sem ofender o trabalho.
+
+---
+
+## 3. Barbearia Rota 88 — (54) 99116-3231
+
+> Fala! Tudo bem? Sou [SEU NOME], faço sites pra negócios de Caxias.
+>
+> A Rota 88 é 4,9 no Google e o Instagram é só trabalho bom — "cabelo & barba & brothers" ficou claro. Mas quem te acha no Google não vê nada disso: sem site, sem horário, sem botão.
+>
+> E aí o cara que queria cortar sábado abre a ficha de vocês, não entende nada e manda mensagem pra outra.
+>
+> Eu já fiz a prévia do site da Rota 88 no clima da barbearia, com as fotos de vocês e o botão "chamar no WhatsApp" já com o texto pronto.
+>
+> Tô fechando 5 sites em Caxias esse mês. O seu fica R$ 250 (normal R$ 350), entrego em 3 dias e você só paga depois de aprovar.
+>
+> Te mando?
+
+**Tática:** usa a linguagem da marca ("chama no watts", "brothers") — quebra o "isso é propaganda".
+
+---
+
+## 4. Quelen Bauer — (54) 99949-1586
+
+> Oi, Quelen! Tudo bem? Sou [SEU NOME], faço sites pra negócios de Caxias.
+>
+> Vi o "como meu hobby virou renda" no seu perfil e o 5,0 com 49 avaliações. Seu trabalho é o tipo que se vende sozinho quando a pessoa vê — o problema é que ela só vê se já te seguir.
+>
+> Quem pesquisa "unhas em gel Caxias" no Google não te encontra. Encontra studio que tem site, com preço, foto e botão de agendar.
+>
+> Eu montei uma prévia do seu site com as suas fotos, explicando gel, alongamento e blindagem, e botão de WhatsApp com a mensagem de agendamento pronta.
+>
+> Tô fechando 5 sites em Caxias esse mês: R$ 250 (normal R$ 350), no ar em 3 dias, você paga só depois de aprovar.
+>
+> Posso te mandar o link?
+
+**Tática:** começa pelo conteúdo dela (não por elogio genérico) e transforma o elogio em argumento de venda.
+
+---
+
+## 5. Luciana Rosa Beauty Studio — (54) 98426-1174
+
+> Oi! Tudo bem? Sou [SEU NOME], faço sites pra negócios de Caxias.
+>
+> O Luciana Rosa tem o que quase nenhum studio daqui tem: cabelo, unhas e sobrancelha no mesmo lugar, com 5,0 e 127 avaliações. Isso é argumento de venda — mas só pra quem já te conhece.
+>
+> No Google, quem procura "studio de beleza São Pelegrino" não acha site de vocês. Acha ficha sem foto, sem serviço, sem botão.
+>
+> Eu montei a prévia do site do studio com as fotos de vocês, os serviços separados e botão de WhatsApp pra agendar.
+>
+> Tô fechando 5 sites em Caxias esse mês: R$ 250 (normal R$ 350), 3 dias e pagamento só depois de aprovar.
+>
+> Te mando o link pra ver?
+
+**Tática:** o diferencial do negócio vira a primeira frase; a nota alta entra como confirmação.
+
+---
+
+## Quando responderem "manda" (o link)
+
+> Segue: [LINK]
+>
+> Abre no celular que fica melhor. O botão verde abre o seu WhatsApp com a mensagem já escrita — o cliente só aperta enviar.
+>
+> Isso é uma prévia: foto, texto, cor e ordem das seções eu troco em 1 dia, sem cobrar.
+>
+> Quer que eu já reserve o seu pra essa semana?
+
+## Se você for mandar prints em vez de link
+
+> Vou te mandar 3 prints aqui — é a prévia que eu montei com as fotos de vocês.
+>
+> (envie as imagens)
+>
+> O botão de WhatsApp abre a conversa já com "quero agendar" escrito, então ninguém desiste no meio.
+>
+> Gostou? Se quiser, eu já começo hoje.
+
+---
+
+## Follow-up 1 — 2 dias depois (só para quem não respondeu)
+
+> Oi! Passando pra saber se você chegou a ver.
+>
+> Se não gostou de alguma coisa, me fala que eu ajusto — não cobro por isso. Se preferir, mando 2 prints aqui mesmo.
+
+## Follow-up 2 — 4 a 5 dias depois (o último)
+
+> Vou fechar as vagas desse mês na sexta. Se quiser garantir os R$ 250, me responde até quinta que eu reservo o seu.
+>
+> Se não for o momento, tranquilo: me manda "depois" que eu não te chamo mais. 👍
+
+> ⚠️ Use o follow-up 2 **só se você realmente for limitar as vagas**. Se não for, troque por:
+> "Se não for o momento, me diz que eu paro de te chamar. Se mudar de ideia, a prévia fica salva aqui."
+
+---
+
+## Quebra de objeção (respostas prontas)
+
+**"Tá caro"**
+> Entendo. Olha a conta: um corte seu é uns R$ 50. R$ 250 é o que você fatura em 5 cortes — e o site fica no ar por anos, trabalhando 24h.
+> E não é gasto que volta todo mês: é pagamento único, sem mensalidade.
+
+**"Vou pensar"**
+> Claro. Só me ajuda a te responder direito: o que tá pesando é o valor, o prazo ou o site não ter ficado com a cara do negócio?
+> Assim eu resolvo o ponto certo em vez de te encher.
+
+**"Já tenho Instagram"**
+> Instagram é vitrine, site é endereço. Quem te acha no Google e não acha site desconfia — e o Instagram quase nunca aparece na busca.
+> O site também serve pra mandar no lugar do "link da bio".
+
+**"Não preciso disso"**
+> Beleza. Só uma pergunta: quantos clientes novos te acharam no Google esse mês?
+> Se você não sabe, é porque não tem site pra contar. A prévia já tá pronta, não custa olhar.
+
+**"Meu sobrinho/conhecido faz"**
+> Se ele entrega e mantém, ótimo mesmo. Se um dia ele parar, a prévia tá pronta e é sua — eu só cobro se você quiser publicar.
+
+**"Manda o orçamento"**
+> Site de uma página: apresentação, serviços, fotos, endereço com mapa, Instagram e botão de WhatsApp que abre a conversa escrita.
+> R$ 250 a R$ 350, pagamento único, no ar em até 3 dias úteis, com ajuste de texto e foto incluso.
+> Reservo o seu?
+
+**"Agora não"**
+> Tranquilo. Deixo a prévia salva no seu nome por 30 dias — se quiser retomar, só me chamar. Sucesso aí!
+
+---
+
+## Fechamento (quando disserem sim)
+
+> Fechado! Pra começar preciso de:
+> • nome e endereço do negócio
+> • horário de funcionamento
+> • 4 a 6 fotos que você quer usar
+> • seu Instagram
+>
+> O resto eu faço. Pix: [CHAVE]. Assim que cair, começo e te mando o link pra aprovar em até 3 dias.
+> Se algo não estiver como você quer, ajusto quantas vezes precisar até você aprovar.
+
+---
+
+## Por que isso vende (para você repetir a lógica)
+
+| Tática | Onde está |
+| --- | --- |
+| PAS (problema → agitação → solução) | "não acha site… fecha e vai na próxima… eu já montei a prévia" |
+| Prova social | nota + número exato de avaliações |
+| Especificidade | nome do bairro, frase do perfil, serviço específico |
+| Ancoragem de preço | "R$ 250 (o normal é R$ 350)" |
+| Redução de risco | "só paga depois de aprovar", "ajusto sem cobrar" |
+| Escassez honesta | "fechando 5 sites esse mês" |
+| CTA de baixo atrito | pergunta que se responde com uma palavra |
+| Follow-up com prazo | 2 toques, o segundo com data |
+
+**O que não fazer:** textão, "somos especialistas em transformação digital", pedir reunião no primeiro contato,
+mandar áudio sem permissão, mandar o mesmo texto para todos, e insistir depois do "não".
