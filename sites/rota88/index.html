@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rota 88 — Barbearia na Exposição, Caxias do Sul</title>
+<meta name="description" content="Barbearia Rota 88, na Exposição em Caxias do Sul. Cabelo, barba e aquele clima de irmandade. Agende pelo WhatsApp.">
+<meta property="og:title" content="Rota 88 — Barbearia em Caxias do Sul">
+<meta property="og:description" content="Cabelo & barba & brothers. Agende seu horário pelo WhatsApp.">
+<style>
+:root{
+  --bg:#0b0f0c; --panel:#101711; --line:#22301f;
+  --lime:#c9f75b; --lime-dim:#9dc63f; --text:#eef3e8; --muted:#9aa894;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+h1,h2,h3{margin:0 0 .5em;line-height:1.02;letter-spacing:-.02em}
+h1{font-size:clamp(2.8rem,8vw,5.6rem);font-weight:900;text-transform:uppercase}
+h2{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:850;text-transform:uppercase}
+p{margin:0 0 1rem;color:var(--muted)}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+.kicker{display:inline-block;font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--lime);margin-bottom:.8rem}
+.top{position:sticky;top:0;z-index:20;background:rgba(11,15,12,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;padding:.8rem 0;gap:1rem}
+.brand{font-weight:900;letter-spacing:.1em;font-size:1.25rem;display:flex;align-items:center;gap:.5rem}
+.brand b{color:var(--lime);font-size:1.5rem}
+nav{display:flex;gap:1.4rem;font-size:.88rem;color:var(--muted)}
+nav a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.4rem;border-radius:8px;font-weight:800;font-size:.92rem;text-transform:uppercase;letter-spacing:.04em;transition:.18s;border:1px solid transparent}
+.btn-lime{background:var(--lime);color:#101607}
+.btn-lime:hover{background:#dcffa0;transform:translateY(-2px)}
+.btn-line{border-color:var(--line);color:var(--text)}
+.btn-line:hover{border-color:var(--lime);color:var(--lime)}
+.btn.small{padding:.58rem 1rem;font-size:.78rem}
+.hero{padding:3.4rem 0 2.6rem;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:end}
+.hero .ultra{font-size:clamp(5rem,18vw,12rem);line-height:.8;color:transparent;-webkit-text-stroke:1px var(--line);display:block;margin-bottom:-.1em}
+.hero p.lead{font-size:1.05rem;max-width:32ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.6rem}
+.hero-art{position:relative}
+.hero-art img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
+.hero-art .stamp{position:absolute;top:14px;right:14px;background:var(--lime);color:#101607;font-weight:900;font-size:.72rem;letter-spacing:.14em;padding:.4rem .6rem;border-radius:6px;text-transform:uppercase}
+.marquee{border-block:1px solid var(--line);overflow:hidden;background:#0e140f;padding:.7rem 0;white-space:nowrap}
+.marquee div{display:inline-block;animation:slide 22s linear infinite;font-weight:800;text-transform:uppercase;letter-spacing:.18em;font-size:.8rem;color:var(--lime-dim)}
+.marquee span{margin:0 1.6rem}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+section{padding:3.6rem 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:1.5rem}
+.card h3{font-size:1.05rem;letter-spacing:.02em}
+.card p{font-size:.92rem;margin:0}
+.card .n{color:var(--lime);font-weight:900;font-size:.8rem;letter-spacing:.16em}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.7rem}
+.gal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;border:1px solid var(--line);transition:.3s}
+.gal img:hover{transform:scale(1.03);border-color:var(--lime)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split ul{list-style:none;padding:0;margin:1rem 0 0}
+.split li{padding:.6rem 0;border-bottom:1px solid var(--line);color:var(--muted)}
+.split li b{color:var(--text)}
+.cta{background:linear-gradient(150deg,#101a0f,#0b0f0c);border-top:1px solid var(--line);text-align:center}
+.cta .wrap{max-width:700px}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.8rem;margin-top:2.2rem;text-align:left}
+.info div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:1.1rem}
+.info h3{font-size:.9rem;text-transform:uppercase;letter-spacing:.1em;margin-bottom:.3rem}
+.info a,.info p{font-size:.9rem;margin:0;color:var(--muted)}
+footer{padding:1.8rem 0;border-top:1px solid var(--line);font-size:.78rem;color:#6f7d6a}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.float{position:fixed;right:18px;bottom:18px;z-index:30;background:#25d366;color:#06230f;border-radius:999px;padding:.9rem 1.2rem;font-weight:800;font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.5)}
+@media(max-width:840px){.hero{grid-template-columns:1fr}.hero .ultra{display:none}.split{grid-template-columns:1fr}nav{display:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand"><b>88</b> ROTA</div>
+    <nav>
+      <a href="#servicos">Serviços</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#casa">A casa</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn-lime small" href="https://wa.me/5554991163231?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Rota%2088%20e%20quero%20agendar." target="_blank" rel="noopener">Agendar</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div>
+      <span class="kicker">Exposição · Caxias do Sul</span>
+      <h1>Cabelo &amp; barba &amp; brothers.</h1>
+      <p class="lead">A Rota 88 é parada obrigatória de quem leva o visual a sério. Corte alinhado, barba na régua e aquele papo de sempre.</p>
+      <div class="hero-actions">
+        <a class="btn btn-lime" href="https://wa.me/5554991163231?text=Ol%C3%A1!%20Quero%20agendar%20na%20Rota%2088." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <a class="btn btn-line" href="#servicos">Ver serviços</a>
+      </div>
+      <p style="margin-top:1.6rem;font-size:.88rem">★ 4,9 no Google · 37 avaliações</p>
+    </div>
+    <div class="hero-art">
+      <img src="img/03.jpg" alt="Barba sendo feita na Barbearia Rota 88">
+      <span class="stamp">Rota 88</span>
+    </div>
+  </section>
+
+  <div class="marquee"><div><span>ROTA 88</span><span>CABELO</span><span>BARBA</span><span>BROTHERS</span><span>EXPOSIÇÃO · CAXIAS DO SUL</span><span>ROTA 88</span><span>CABELO</span><span>BARBA</span><span>BROTHERS</span><span>EXPOSIÇÃO · CAXIAS DO SUL</span></div></div>
+
+  <section id="servicos">
+    <div class="wrap">
+      <span class="kicker">Serviços</span>
+      <h2>Na régua.</h2>
+      <div class="grid">
+        <article class="card"><span class="n">01</span><h3>Corte masculino</h3><p>Do social ao degradê, com leitura do seu estilo.</p></article>
+        <article class="card"><span class="n">02</span><h3>Barba</h3><p>Alinhamento, navalha e finalização.</p></article>
+        <article class="card"><span class="n">03</span><h3>Combo</h3><p>Corte + barba para sair pronto.</p></article>
+        <article class="card"><span class="n">04</span><h3>Corte infantil</h3><p>Paciência e capricho com os pequenos.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="galeria" class="wrap">
+    <span class="kicker">Galeria</span>
+    <h2>O trabalho fala.</h2>
+    <div class="gal" style="margin-top:1.6rem">
+      <img src="img/01.jpg" alt="Post da Rota 88">
+      <img src="img/04.jpg" alt="Cliente na Rota 88">
+    </div>
+  </section>
+
+  <section id="casa" class="split wrap">
+    <div>
+      <span class="kicker">A casa</span>
+      <h2>Fica na General Canabarro.</h2>
+      <p>Um espaço simples, direto e sem frescura: você chega, senta, conversa e sai com o cabelo do jeito que queria.</p>
+      <ul>
+        <li><b>Endereço</b><br>R. Gen. Canabarro, 1439 — Exposição</li>
+        <li><b>Atendimento</b><br>Com hora marcada — combine o dia no WhatsApp</li>
+        <li><b>Contato</b><br>(54) 99116-3231</li>
+      </ul>
+      <a class="btn btn-line" style="margin-top:1.3rem" href="https://www.instagram.com/barbearia_rota88/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+    <img src="img/02.jpg" alt="Ambiente da Rota 88" style="width:100%;border-radius:12px;border:1px solid var(--line);aspect-ratio:4/5;object-fit:cover">
+  </section>
+
+  <section class="cta" id="contato">
+    <div class="wrap">
+      <span class="kicker">Agende</span>
+      <h2 style="font-size:clamp(2rem,6vw,3.4rem)">Chama no watts.</h2>
+      <p>Manda mensagem com o dia que você quer e a gente encaixa.</p>
+      <a class="btn btn-lime" href="https://wa.me/5554991163231?text=Ol%C3%A1!%20Quero%20agendar%20na%20Rota%2088." target="_blank" rel="noopener">Falar no WhatsApp</a>
+      <div class="info">
+        <div><h3>WhatsApp</h3><a href="https://wa.me/5554991163231" target="_blank" rel="noopener">(54) 99116-3231</a></div>
+        <div><h3>Instagram</h3><a href="https://www.instagram.com/barbearia_rota88/" target="_blank" rel="noopener">@barbearia_rota88</a></div>
+        <div><h3>Como chegar</h3><a href="https://www.google.com/maps/place/Barbearia+Rota+88/@-29.1745178,-51.1732451,17z" target="_blank" rel="noopener">Abrir no Maps</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Rota 88 · Caxias do Sul — RS</span>
+    <span>Página de demonstração. Fotos do perfil público do negócio.</span>
+  </div>
+</footer>
+
+<a class="float" href="https://wa.me/5554991163231?text=Ol%C3%A1!%20Quero%20agendar%20na%20Rota%2088." target="_blank" rel="noopener">WhatsApp</a>
+
+</body>
+</html>

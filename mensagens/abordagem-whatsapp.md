@@ -1,0 +1,117 @@
+# Mensagens de abordagem — WhatsApp
+
+Textos prontos para **revisão e envio manual** pelo usuário. Nada aqui foi enviado.
+Regra: só usar o WhatsApp confirmado na pesquisa (`pesquisas/caxias-do-sul-2026-12-13.md`).
+
+Antes de enviar, confirme duas coisas:
+1. O número está com foto/nome do negócio no WhatsApp.
+2. Você está de acordo com o valor e o prazo que aparecem na conversa.
+
+---
+
+## 1. Barbearia Dom — (54) 99198-2650
+
+> Oi! Tudo bem? Meu nome é [SEU NOME] e eu monto sites para negócios de Caxias.
+>
+> Achei a Dom no Google — 4,8 com 288 avaliações é difícil de achar em barbearia — e o Instagram de vocês mostra bem o cuidado com o acabamento.
+>
+> Fiz uma prévia de site pra Dom, com as fotos de vocês e um botão que já abre o WhatsApp com a mensagem de agendamento pronta. Posso te mandar o link pra dar uma olhada?
+>
+> Fica entre R$ 250 e R$ 350, pagamento único.
+
+**Por que funciona:** cita a nota (prova de que você olhou), elogia o trabalho e não o dono, e o pedido é só "posso te mandar o link?".
+
+---
+
+## 2. JAPPA — (54) 99900-1460
+
+> Oi! Tudo bem? Sou [SEU NOME], faço sites para negócios de Caxias.
+>
+> Vi que a JAPPA trabalha com reconstrução capilar além da barbearia — é um serviço que quase ninguém explica bem na internet, e isso pesa na hora de alguém decidir.
+>
+> Montei uma prévia de site pra JAPPA explicando os serviços e com botão direto pro WhatsApp pra avaliação. Te mando o link?
+>
+> Fica entre R$ 250 e R$ 350, uma vez só.
+
+**Por que funciona:** a personalização é o diferencial do serviço (reconstrução capilar), não um elogio genérico.
+
+---
+
+## 3. Barbearia Rota 88 — (54) 99116-3231
+
+> Oi! Tudo bem? Sou [SEU NOME], trabalho com sites aqui em Caxias.
+>
+> A bio de vocês é "chama no watts" e o Instagram é só trabalho bom — mas quem te encontra no Google não vê isso, cai numa ficha sem site.
+>
+> Fiz uma prévia de site pra Rota 88 no clima da barbearia, com o botão de WhatsApp já com a mensagem pronta. Posso te mandar o link?
+>
+> Entre R$ 250 e R$ 350, pagamento único.
+
+**Por que funciona:** usa a linguagem da própria marca ("chama no watts") e mostra o problema concreto (quem vem do Google).
+
+---
+
+## 4. Quelen Bauer — (54) 99949-1586
+
+> Oi, Quelen! Tudo bem? Sou [SEU NOME], faço sites para negócios de Caxias.
+>
+> Vi o "como meu hobby virou renda" no seu Instagram e o 5,0 com 49 avaliações — o trabalho fala por si.
+>
+> Montei uma prévia de site com as suas fotos, explicando gel, alongamento e blindagem, e um botão que abre o WhatsApp já com a mensagem de agendamento. Te mando o link pra ver?
+>
+> Fica entre R$ 250 e R$ 350, uma vez só.
+
+**Por que funciona:** usa uma publicação real dela como abertura (sem parecer elogio automático) e lista os serviços que ela já divulga.
+
+---
+
+## 5. Luciana Rosa Beauty Studio — (54) 98426-1174
+
+> Oi! Tudo bem? Sou [SEU NOME], monto sites para negócios de Caxias.
+>
+> O Luciana Rosa tem uma coisa que quase nenhum studio daqui tem: equipe completa — cabelo, unhas e sobrancelha no mesmo lugar. E 5,0 com 127 avaliações.
+>
+> Fiz uma prévia de site com as fotos do studio e botão de WhatsApp pra agendamento. Posso te mandar o link?
+>
+> Entre R$ 250 e R$ 350, pagamento único.
+
+**Por que funciona:** o argumento é o que o studio tem de diferente, e a nota alta aparece como confirmação, não como elogio.
+
+---
+
+## Se a pessoa responder "manda"
+
+> Fechado! Segue o link: [LINK]
+>
+> É uma prévia, então posso trocar foto, texto, cor e ordem das seções — o site fica com a sua cara.
+>
+> O botão de agendamento já abre o WhatsApp com a mensagem escrita. Se quiser, eu publico no seu domínio ou num endereço tipo `barbeariadom.com.br` e você só me passa as fotos que quiser usar.
+>
+> Qualquer ajuste me diz que eu faço na hora.
+
+## Se perguntar o preço
+
+> Fica entre R$ 250 e R$ 350, dependendo do que você quiser incluir (galeria, mais seções, texto novo). É pagamento único, sem mensalidade.
+>
+> Entrego em [PRAZO] depois do "pode ir". Começo pelo que você já viu na prévia, então é rápido.
+
+## Follow-up (3 a 4 dias depois, só uma vez)
+
+> Oi! Passando pra saber se você chegou a ver a prévia do site. Se não for o momento, sem problema — só me diz que eu paro de te chamar. 🙂
+
+---
+
+## Ordem e cuidado no envio
+
+- **Uma conversa por vez.** Cinco mensagens iguais no mesmo dia, de número novo, é o jeito mais rápido de virar spam.
+- Comece por **JAPPA e Quelen** (notas altas, negócio próprio, perfil ativo).
+- Mande em horário comercial, mas **evite 12h–13h30** e depois das 19h.
+- Se não responder em 3–4 dias, um único follow-up. Depois disso, encerra.
+- Não mande áudio no primeiro contato e não peça reunião: o pedido é sempre "posso te mandar o link?".
+- Se a pessoa disser que já tem site, pergunte se ela mesma atualiza e ofereça a prévia como comparação — sem desmerecer o que existe.
+
+## Observações sobre as prévias
+
+- As fotos são as publicações públicas do próprio negócio (uso como espaço reservado na demonstração).
+- Os serviços listados nas páginas são **ilustrativos** — confirme com o dono antes de publicar.
+- Horários de funcionamento **não** foram confirmados em todos os casos: as páginas falam em "hora marcada" em vez de inventar horário.

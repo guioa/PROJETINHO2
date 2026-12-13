@@ -13,6 +13,25 @@ com botão de WhatsApp.
 
 - `SKILL marketreaserch.md` — instruções da pesquisa (skill de prospecção)
 - `pesquisas/` — resultados, um arquivo por data
+- `sites/` — prévias de site (uma pasta por negócio) e `sites/index.html` com a galeria
+- `mensagens/` — textos de abordagem no WhatsApp, prontos para revisão e envio manual
+
+## Prévias prontas
+
+Abra `sites/index.html` no navegador para ver as cinco juntas.
+
+| Negócio | Pasta | WhatsApp |
+| --- | --- | --- |
+| Barbearia Dom | `sites/dom-barbershop/` | (54) 99198-2650 |
+| JAPPA | `sites/jappa/` | (54) 99900-1460 |
+| Barbearia Rota 88 | `sites/rota88/` | (54) 99116-3231 |
+| Quelen Bauer | `sites/quelen-bauer/` | (54) 99949-1586 |
+| Luciana Rosa Beauty Studio | `sites/luciana-rosa/` | (54) 98426-1174 |
+
+Cada página é um HTML autocontido (CSS embutido + pasta `img/`), com botão de WhatsApp
+que abre a conversa com mensagem pronta, links de Instagram e Maps, e aviso de que é
+uma demonstração. Serviços listados são ilustrativos; horários só aparecem quando
+confirmados — do contrário, a página fala em "hora marcada".
 
 ## Regras da pesquisa
 
