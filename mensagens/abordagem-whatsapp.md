@@ -41,13 +41,15 @@ Antes de enviar, confirme duas coisas:
 
 > Oi! Tudo bem? Sou [SEU NOME], trabalho com sites aqui em Caxias.
 >
-> A bio de vocês é "chama no watts" e o Instagram é só trabalho bom — mas quem te encontra no Google não vê isso, cai numa ficha sem site.
+> Vi a Rota 88 no Google (4,9 com 37 avaliações) e o "cabelo & barba & brothers" na bio. O Instagram mostra bem o cuidado com o corte e a barba.
 >
-> Fiz uma prévia de site pra Rota 88 no clima da barbearia, com o botão de WhatsApp já com a mensagem pronta. Posso te mandar o link?
+> Procurei um site de vocês e não encontrei — quem chega pela busca vê só a ficha do Google, sem os serviços explicados e sem um botão direto pro WhatsApp.
 >
-> Entre R$ 250 e R$ 350, pagamento único.
+> Fiz uma prévia do site no clima da barbearia, com as fotos de vocês e o botão já com a mensagem pronta. Posso te mandar o link pra ver? Sem compromisso.
+>
+> Se gostar, fica R$ 250, pagamento único.
 
-**Por que funciona:** usa a linguagem da própria marca ("chama no watts") e mostra o problema concreto (quem vem do Google).
+**Por que funciona:** usa a linguagem da própria marca e apresenta a ausência do site como observação, não como acusação. O pedido é só ver a prévia.
 
 ---
 

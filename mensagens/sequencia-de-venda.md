@@ -71,17 +71,17 @@ Galeria com os cinco: https://guioa.github.io/caxias/
 
 > Fala! Tudo bem? Sou [SEU NOME], faço sites pra negócios de Caxias.
 >
-> A Rota 88 é 4,9 no Google e o Instagram é só trabalho bom — "cabelo & barba & brothers" ficou claro. Mas quem te acha no Google não vê nada disso: sem site, sem horário, sem botão.
+> Vi a Rota 88 no Google — 4,9 com 37 avaliações — e o Instagram de vocês mostra bem o cuidado com o corte e a barba. O "cabelo & barba & brothers" diz tudo sobre o clima da casa.
 >
-> E aí o cara que queria cortar sábado abre a ficha de vocês, não entende nada e manda mensagem pra outra.
+> Procurando por vocês, não encontrei um site. Quem chega pela busca acaba vendo só a ficha do Google, sem um site com os serviços explicados e um botão que leve direto pro WhatsApp.
 >
-> Eu já fiz a prévia do site da Rota 88 no clima da barbearia, com as fotos de vocês e o botão "chamar no WhatsApp" já com o texto pronto.
+> Montei uma prévia do site da Rota 88 no clima da barbearia, com as fotos de vocês e o botão que já abre a conversa com a mensagem escrita.
 >
-> Tô fechando 5 sites em Caxias esse mês. O seu fica R$ 250 (normal R$ 350), entrego em 3 dias e você só paga depois de aprovar.
+> Se quiser, te mando o link pra dar uma olhada — sem compromisso.
 >
-> Te mando?
+> Se gostar, o site fica R$ 250, pagamento único, e no ar em 3 dias.
 
-**Tática:** usa a linguagem da marca ("chama no watts", "brothers") — quebra o "isso é propaganda".
+**Tática:** conversa em vez de cobrança: elogio específico, o problema entra como observação ("não encontrei") e o pedido é só olhar a prévia. Sem medo, sem escassez.
 
 ---
 
