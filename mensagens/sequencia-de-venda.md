@@ -89,17 +89,17 @@ Galeria com os cinco: https://guioa.github.io/caxias/
 
 > Oi, Quelen! Tudo bem? Sou [SEU NOME], faço sites pra negócios de Caxias.
 >
-> Vi o "como meu hobby virou renda" no seu perfil e o 5,0 com 49 avaliações. Seu trabalho é o tipo que se vende sozinho quando a pessoa vê — o problema é que ela só vê se já te seguir.
+> Vi o "como meu hobby virou renda" no seu Instagram e o 5,0 com 49 avaliações. O seu trabalho aparece bem nas fotos — gel, alongamento e blindagem falam por si.
 >
-> Quem pesquisa "unhas em gel Caxias" no Google não te encontra. Encontra studio que tem site, com preço, foto e botão de agendar.
+> Procurando por você, não encontrei um site. Quem chega pela busca acaba vendo só a ficha do Google — não encontra uma página com os serviços explicados e um botão que leve direto pro WhatsApp.
 >
-> Eu montei uma prévia do seu site com as suas fotos, explicando gel, alongamento e blindagem, e botão de WhatsApp com a mensagem de agendamento pronta.
+> Montei uma prévia do seu site com as suas fotos, explicando os serviços, e o botão que já abre a conversa com a mensagem de agendamento escrita.
 >
-> Tô fechando 5 sites em Caxias esse mês: R$ 250 (normal R$ 350), no ar em 3 dias, você paga só depois de aprovar.
+> Se quiser, te mando o link pra dar uma olhada — sem compromisso.
 >
-> Posso te mandar o link?
+> Se gostar, o site fica R$ 250 — pagamento único — e entra no ar em 3 dias.
 
-**Tática:** começa pelo conteúdo dela (não por elogio genérico) e transforma o elogio em argumento de venda.
+**Tática:** conversa em vez de cobrança: começa por uma publicação real dela, o problema entra como observação ("não encontrei") e o pedido é só olhar a prévia. Sem medo, sem escassez.
 
 ---
 

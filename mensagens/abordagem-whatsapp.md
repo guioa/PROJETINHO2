@@ -55,15 +55,17 @@ Antes de enviar, confirme duas coisas:
 
 ## 4. Quelen Bauer — (54) 99949-1586
 
-> Oi, Quelen! Tudo bem? Sou [SEU NOME], faço sites para negócios de Caxias.
+> Oi, Quelen! Tudo bem? Sou [SEU NOME], trabalho com sites aqui em Caxias.
 >
-> Vi o "como meu hobby virou renda" no seu Instagram e o 5,0 com 49 avaliações — o trabalho fala por si.
+> Vi o "como meu hobby virou renda" no seu Instagram e o 5,0 com 49 avaliações — as fotos do seu trabalho falam por si.
 >
-> Montei uma prévia de site com as suas fotos, explicando gel, alongamento e blindagem, e um botão que abre o WhatsApp já com a mensagem de agendamento. Te mando o link pra ver?
+> Procurei um site seu e não encontrei. Quem chega pela busca vê só a ficha do Google — não encontra uma página com os serviços e um botão direto pro WhatsApp.
 >
-> Fica entre R$ 250 e R$ 350, uma vez só.
+> Fiz uma prévia do site com as suas fotos, explicando gel, alongamento e blindagem, e o botão já com a mensagem de agendamento pronta. Posso te mandar o link pra ver? Sem compromisso.
+>
+> Se gostar, fica R$ 250, pagamento único.
 
-**Por que funciona:** usa uma publicação real dela como abertura (sem parecer elogio automático) e lista os serviços que ela já divulga.
+**Por que funciona:** abre com uma publicação real dela (sem parecer elogio automático), fala da ausência do site como observação e o pedido é só ver a prévia.
 
 ---
 
