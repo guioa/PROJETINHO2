@@ -43,7 +43,7 @@ Antes de enviar, confirme duas coisas:
 >
 > Vi a Rota 88 no Google (4,9 com 37 avaliações) e o "cabelo & barba & brothers" na bio. O Instagram mostra bem o cuidado com o corte e a barba.
 >
-> Procurei um site de vocês e não encontrei — quem chega pela busca vê só a ficha do Google, sem os serviços explicados e sem um botão direto pro WhatsApp.
+> Procurei um site de vocês e não encontrei. Quem chega pela busca vê só a ficha do Google — não encontra uma página com os serviços e um botão direto pro WhatsApp.
 >
 > Fiz uma prévia do site no clima da barbearia, com as fotos de vocês e o botão já com a mensagem pronta. Posso te mandar o link pra ver? Sem compromisso.
 >

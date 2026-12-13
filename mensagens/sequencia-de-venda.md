@@ -73,13 +73,13 @@ Galeria com os cinco: https://guioa.github.io/caxias/
 >
 > Vi a Rota 88 no Google — 4,9 com 37 avaliações — e o Instagram de vocês mostra bem o cuidado com o corte e a barba. O "cabelo & barba & brothers" diz tudo sobre o clima da casa.
 >
-> Procurando por vocês, não encontrei um site. Quem chega pela busca acaba vendo só a ficha do Google, sem um site com os serviços explicados e um botão que leve direto pro WhatsApp.
+> Procurando por vocês, não encontrei um site. Quem chega pela busca acaba vendo só a ficha do Google — não encontra uma página com os serviços explicados e um botão que leve direto pro WhatsApp.
 >
 > Montei uma prévia do site da Rota 88 no clima da barbearia, com as fotos de vocês e o botão que já abre a conversa com a mensagem escrita.
 >
 > Se quiser, te mando o link pra dar uma olhada — sem compromisso.
 >
-> Se gostar, o site fica R$ 250, pagamento único, e no ar em 3 dias.
+> Se gostar, o site fica R$ 250 — pagamento único — e entra no ar em 3 dias.
 
 **Tática:** conversa em vez de cobrança: elogio específico, o problema entra como observação ("não encontrei") e o pedido é só olhar a prévia. Sem medo, sem escassez.
 
