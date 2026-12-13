@@ -107,17 +107,17 @@ Galeria com os cinco: https://guioa.github.io/caxias/
 
 > Oi! Tudo bem? Sou [SEU NOME], faço sites pra negócios de Caxias.
 >
-> O Luciana Rosa tem o que quase nenhum studio daqui tem: cabelo, unhas e sobrancelha no mesmo lugar, com 5,0 e 127 avaliações. Isso é argumento de venda — mas só pra quem já te conhece.
+> Vi o Luciana Rosa no Google — 5,0 com 127 avaliações — e o Instagram de vocês mostra bem o cuidado com cada detalhe. Cabelo, unhas e sobrancelha no mesmo lugar é uma comodidade que poucos studios daqui oferecem.
 >
-> No Google, quem procura "studio de beleza São Pelegrino" não acha site de vocês. Acha ficha sem foto, sem serviço, sem botão.
+> Procurando por vocês, não encontrei um site. Quem chega pela busca acaba vendo só a ficha do Google — não encontra uma página com os serviços explicados e um botão que leve direto pro WhatsApp.
 >
-> Eu montei a prévia do site do studio com as fotos de vocês, os serviços separados e botão de WhatsApp pra agendar.
+> Montei uma prévia do site do studio com as fotos de vocês, os serviços separados e o botão que já abre a conversa com a mensagem de agendamento escrita.
 >
-> Tô fechando 5 sites em Caxias esse mês: R$ 250 (normal R$ 350), 3 dias e pagamento só depois de aprovar.
+> Se quiser, te mando o link pra dar uma olhada — sem compromisso.
 >
-> Te mando o link pra ver?
+> Se gostar, o site fica R$ 250 — pagamento único — e entra no ar em 3 dias.
 
-**Tática:** o diferencial do negócio vira a primeira frase; a nota alta entra como confirmação.
+**Tática:** conversa em vez de cobrança: elogio específico, o diferencial do studio aparece na primeira frase e o problema entra como observação ("não encontrei"). O pedido é só olhar a prévia.
 
 ---
 

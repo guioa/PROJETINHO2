@@ -71,15 +71,17 @@ Antes de enviar, confirme duas coisas:
 
 ## 5. Luciana Rosa Beauty Studio — (54) 98426-1174
 
-> Oi! Tudo bem? Sou [SEU NOME], monto sites para negócios de Caxias.
+> Oi! Tudo bem? Sou [SEU NOME], trabalho com sites aqui em Caxias.
 >
-> O Luciana Rosa tem uma coisa que quase nenhum studio daqui tem: equipe completa — cabelo, unhas e sobrancelha no mesmo lugar. E 5,0 com 127 avaliações.
+> Vi o Luciana Rosa no Google — 5,0 com 127 avaliações — e o Instagram de vocês mostra bem o cuidado com cada detalhe. Cabelo, unhas e sobrancelha no mesmo lugar é uma comodidade que poucos studios daqui oferecem.
 >
-> Fiz uma prévia de site com as fotos do studio e botão de WhatsApp pra agendamento. Posso te mandar o link?
+> Procurei um site de vocês e não encontrei. Quem chega pela busca vê só a ficha do Google — não encontra uma página com os serviços e um botão direto pro WhatsApp.
 >
-> Entre R$ 250 e R$ 350, pagamento único.
+> Fiz uma prévia do site com as fotos do studio e o botão já com a mensagem de agendamento pronta. Posso te mandar o link pra ver? Sem compromisso.
+>
+> Se gostar, fica R$ 250, pagamento único.
 
-**Por que funciona:** o argumento é o que o studio tem de diferente, e a nota alta aparece como confirmação, não como elogio.
+**Por que funciona:** abre pelo que o studio já faz bem (equipe completa e nota alta), apresenta a ausência do site como observação e o pedido é só ver a prévia.
 
 ---
 
