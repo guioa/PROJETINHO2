@@ -28,6 +28,9 @@ User-agent: *
 Disallow: /
 "@ | Set-Content -Path (Join-Path $Destino "robots.txt") -Encoding utf8
 
+# serve os arquivos como estao, sem passar pelo Jekyll
+New-Item -ItemType File -Path (Join-Path $Destino ".nojekyll") -Force | Out-Null
+
 Push-Location $Destino
 try {
   git add -A
