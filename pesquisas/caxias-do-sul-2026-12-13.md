@@ -3,7 +3,7 @@
 - **Data:** 13/12/2026
 - **Serviço:** site com botão de WhatsApp — R$ 250 a R$ 350
 - **Alvos:** barbearias e salões/manicures
-- **Nenhuma mensagem foi enviada.**
+- **Nenhuma mensagem foi enviada por automação.** Os envios manuais e o status de cada negócio ficam em `mensagens/acompanhamento.md`.
 - **Instagram:** 17 de 20 perfis confirmados (nome/endereço na bio).
 - **WhatsApp:** 10 de 20 confirmados pelo próprio negócio (link `wa.me` ou `api.whatsapp.com` na bio/Linktree).
 

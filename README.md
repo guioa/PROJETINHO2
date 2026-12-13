@@ -15,6 +15,7 @@ com botão de WhatsApp.
 - `pesquisas/` — resultados, um arquivo por data
 - `sites/` — prévias de site (uma pasta por negócio) e `sites/index.html` com a galeria
 - `mensagens/` — textos de abordagem no WhatsApp, prontos para revisão e envio manual
+- `mensagens/acompanhamento.md` — status dos envios e o que alterar em cada site quando o cliente responder
 
 ## Prévias prontas
 
@@ -56,4 +57,4 @@ confirmados — do contrário, a página fala em "hora marcada".
 - Não coletar dados pessoais de donos ou clientes
 - Nunca inventar nome, telefone, endereço ou link — campo sem confirmação recebe "não encontrado"
 - "Site não encontrado" não prova que o site não existe
-- Nenhuma mensagem é enviada: os textos ficam prontos para revisão do usuário
+- Nenhuma mensagem é enviada por automação: os textos ficam prontos para revisão e o envio é manual (controle em `mensagens/acompanhamento.md`)
