@@ -3,12 +3,26 @@
 Objetivo de cada mensagem: **fazer a pessoa responder**. A venda fecha na conversa, não na primeira mensagem.
 Nada aqui foi enviado. Copie, ajuste o que está entre `[ ]` e mande você mesmo.
 
+## Links publicados (é isso que você manda)
+
+| Negócio | Link |
+| --- | --- |
+| Barbearia Dom | https://guioa.github.io/caxias/dom-barbershop/ |
+| JAPPA | https://guioa.github.io/caxias/jappa/ |
+| Barbearia Rota 88 | https://guioa.github.io/caxias/rota88/ |
+| Quelen Bauer | https://guioa.github.io/caxias/quelen-bauer/ |
+| Luciana Rosa Beauty Studio | https://guioa.github.io/caxias/luciana-rosa/ |
+
+Galeria com os cinco: https://guioa.github.io/caxias/
+
+> O site está marcado com `robots.txt` bloqueando o Google — a prévia não aparece na busca
+> enquanto não for a versão oficial. Ninguém vai achar isso pesquisando o nome do negócio.
+
 ---
 
 ## Antes de mandar (leia uma vez)
 
-1. **Sem link público, mande prints.** As prévias estão no seu computador. Ou você publica num endereço
-   (GitHub Pages/Netlify) e manda o link, ou manda 2–3 prints do site no WhatsApp — funciona quase igual.
+1. **O link já está publicado.** Cada negócio tem o seu (tabela acima). Manda o link específico, nunca a galeria.
 2. **Nunca mande o mesmo texto para os cinco.** O WhatsApp detecta disparo em massa e derruba o número.
    As cinco mensagens abaixo já são diferentes entre si.
 3. **Ritmo:** 5 a 8 mensagens por dia, em horário comercial (9h–11h30 e 14h–18h). Nunca em lote de uma vez.
@@ -109,7 +123,7 @@ Nada aqui foi enviado. Copie, ajuste o que está entre `[ ]` e mande você mesmo
 
 ## Quando responderem "manda" (o link)
 
-> Segue: [LINK]
+> Segue: [link do negócio — tabela acima]
 >
 > Abre no celular que fica melhor. O botão verde abre o seu WhatsApp com a mensagem já escrita — o cliente só aperta enviar.
 >

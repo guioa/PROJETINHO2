@@ -81,7 +81,7 @@ Antes de enviar, confirme duas coisas:
 
 ## Se a pessoa responder "manda"
 
-> Fechado! Segue o link: [LINK]
+> Fechado! Segue o link: [link do negócio — tabela de links no arquivo `sequencia-de-venda.md`]
 >
 > É uma prévia, então posso trocar foto, texto, cor e ordem das seções — o site fica com a sua cara.
 >

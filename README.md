@@ -28,6 +28,23 @@ Abra `sites/index.html` no navegador para ver as cinco juntas.
 | Quelen Bauer | `sites/quelen-bauer/` | (54) 99949-1586 |
 | Luciana Rosa Beauty Studio | `sites/luciana-rosa/` | (54) 98426-1174 |
 
+## Publicação (links para enviar)
+
+As prévias estão publicadas em GitHub Pages, no repositório `guioa/caxias`:
+
+- Galeria: https://guioa.github.io/caxias/
+- Barbearia Dom: https://guioa.github.io/caxias/dom-barbershop/
+- JAPPA: https://guioa.github.io/caxias/jappa/
+- Rota 88: https://guioa.github.io/caxias/rota88/
+- Quelen Bauer: https://guioa.github.io/caxias/quelen-bauer/
+- Luciana Rosa: https://guioa.github.io/caxias/luciana-rosa/
+
+Para atualizar depois de editar `sites/`, rode `.\publicar.ps1` — ele espelha a pasta `sites/`
+no repositório público e faz o push (o Pages reconstrói em ~1 minuto).
+
+> As páginas publicadas têm `robots.txt` bloqueando indexação: a prévia não aparece no Google
+> enquanto não for a versão oficial do cliente.
+
 Cada página é um HTML autocontido (CSS embutido + pasta `img/`), com botão de WhatsApp
 que abre a conversa com mensagem pronta, links de Instagram e Maps, e aviso de que é
 uma demonstração. Serviços listados são ilustrativos; horários só aparecem quando
