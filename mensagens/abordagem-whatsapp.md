@@ -87,6 +87,76 @@ Antes de enviar, confirme duas coisas:
 
 ---
 
+## 6. Zila Mendoza Nails Designer — (54) 98446-8236
+
+> Oi, Zila! Tudo bem? Meu nome é [SEU NOME] e eu monto sites para negócios de Caxias.
+>
+> Vi os 5,0 com 81 avaliações e o trabalho de manicure, nail design e podologia. Procurando por você, não encontrei um site — quem chega pela busca vê só a ficha do Google.
+>
+> Fiz uma prévia com as fotos do seu perfil e o botão direto pro WhatsApp. Posso te mandar o link pra dar uma olhada? Sem compromisso.
+>
+> Se gostar, fica R$ 250, pagamento único.
+
+**Por que funciona:** cita a nota e a podologia (o diferencial real), apresenta a ausência do site como observação e pede só a permissão para mandar o link.
+
+---
+
+## 7. Kenia Rodrigues Nails — (54) 99674-7044
+
+> Oi, Kenia! Tudo bem? Sou [SEU NOME] e faço sites para negócios de Caxias.
+>
+> Vi a Beauty by Kennia — 5,0 com 39 avaliações — e a bio de manicure russa, blindagem e gel. Procurei um site e não encontrei; no Google aparece só a ficha do shopping.
+>
+> Montei uma prévia com as fotos de vocês e o botão já com a mensagem de agendamento. Te mando o link pra ver? Sem compromisso.
+>
+> Se gostar, fica R$ 250, pagamento único.
+
+**Por que funciona:** usa as palavras da própria bio e a localização real, sem inventar serviço ou horário.
+
+---
+
+## 8. Thaís Lopes | Alongamento de unhas — (54) 99154-8208
+
+> Oi, Thaís! Tudo bem? Sou [SEU NOME], faço sites para negócios de Caxias.
+>
+> Vi os 5,0 com 39 avaliações no @_tlnails e o cuidado com alongamento e gel. Vi também os cursos. Procurando por você, não encontrei um site.
+>
+> Fiz uma prévia com as fotos do seu perfil, os serviços e um espaço pros cursos. Posso te mandar o link? Sem compromisso.
+>
+> Se gostar, fica R$ 250, pagamento único.
+
+**Por que funciona:** o detalhe dos cursos mostra que você olhou o perfil de verdade e abre espaço para um serviço além da unha.
+
+---
+
+## 9. Barbearia Hêntoni Vargas Cabral — (54) 98158-3830
+
+> Oi! Tudo bem? Sou [SEU NOME], faço sites para negócios de Caxias.
+>
+> Vi a Hêntoni Vargas Cabral no Google — 4,9 com 35 avaliações — e o Linktree com a agenda. Procurando por vocês, não encontrei um site.
+>
+> Montei uma prévia no clima da barbearia, com as fotos de vocês e o botão direto pro WhatsApp. Te mando o link pra dar uma olhada? Sem compromisso.
+>
+> Se gostar, fica R$ 250, pagamento único.
+
+**Por que funciona:** cita dois fatos públicos (nota e Linktree) e mantém o pedido no nível mais baixo possível.
+
+---
+
+## 10. Bruna Vargas Nail Designer — (54) 99206-4747
+
+> Oi, Bruna! Tudo bem? Sou [SEU NOME], faço sites para negócios de Caxias.
+>
+> Vi os 5,0 com 82 avaliações e o "sem blindagem não existe" na bio. Procurei um site e não encontrei — no Google aparece só a ficha.
+>
+> Fiz uma prévia com as fotos do seu perfil, os serviços e o link da sua agenda. Posso te mandar? Sem compromisso.
+>
+> Se gostar, fica R$ 250, pagamento único.
+
+**Por que funciona:** abre pela frase da própria Bruna e reconhece o serviço principal dela sem comparar com concorrente.
+
+---
+
 ## Se a pessoa responder "manda"
 
 > Fechado! Segue o link: [link do negócio — tabela de links no arquivo `sequencia-de-venda.md`]
@@ -111,8 +181,8 @@ Antes de enviar, confirme duas coisas:
 
 ## Ordem e cuidado no envio
 
-- **Uma conversa por vez.** Cinco mensagens iguais no mesmo dia, de número novo, é o jeito mais rápido de virar spam.
-- Comece por **JAPPA e Quelen** (notas altas, negócio próprio, perfil ativo).
+- **Uma conversa por vez.** Várias mensagens iguais no mesmo dia, de número novo, é o jeito mais rápido de virar spam.
+- A primeira leva (Dom, JAPPA, Rota 88, Quelen e Luciana) já foi enviada. Para a segunda, comece por **Zila e Bruna** (notas altas e perfil ativo), depois **Kenia e Thaís**, e por último **Hêntoni**.
 - Mande em horário comercial, mas **evite 12h–13h30** e depois das 19h.
 - Se não responder em 3–4 dias, um único follow-up. Depois disso, encerra.
 - Não mande áudio no primeiro contato e não peça reunião: o pedido é sempre "posso te mandar o link?".

@@ -19,7 +19,7 @@ com botão de WhatsApp.
 
 ## Prévias prontas
 
-Abra `sites/index.html` no navegador para ver as cinco juntas.
+Abra `sites/index.html` no navegador para ver as dez juntas.
 
 | Negócio | Pasta | WhatsApp |
 | --- | --- | --- |
@@ -28,6 +28,11 @@ Abra `sites/index.html` no navegador para ver as cinco juntas.
 | Barbearia Rota 88 | `sites/rota88/` | (54) 99116-3231 |
 | Quelen Bauer | `sites/quelen-bauer/` | (54) 99949-1586 |
 | Luciana Rosa Beauty Studio | `sites/luciana-rosa/` | (54) 98426-1174 |
+| Zila Mendoza Nails Designer | `sites/zila-mendoza/` | (54) 98446-8236 |
+| Kenia Rodrigues Nails | `sites/kenia-rodrigues/` | (54) 99674-7044 |
+| Thaís Lopes | `sites/thais-lopes/` | (54) 99154-8208 |
+| Barbearia Hêntoni Vargas Cabral | `sites/barbearia-hentoni/` | (54) 98158-3830 |
+| Bruna Vargas Nail Designer | `sites/bruna-vargas/` | (54) 99206-4747 |
 
 ## Publicação (links para enviar)
 
@@ -39,6 +44,11 @@ As prévias estão publicadas em GitHub Pages, no repositório `guioa/caxias`:
 - Rota 88: https://guioa.github.io/caxias/rota88/
 - Quelen Bauer: https://guioa.github.io/caxias/quelen-bauer/
 - Luciana Rosa: https://guioa.github.io/caxias/luciana-rosa/
+- Zila Mendoza: https://guioa.github.io/caxias/zila-mendoza/
+- Kenia Rodrigues: https://guioa.github.io/caxias/kenia-rodrigues/
+- Thaís Lopes: https://guioa.github.io/caxias/thais-lopes/
+- Hêntoni Vargas Cabral: https://guioa.github.io/caxias/barbearia-hentoni/
+- Bruna Vargas: https://guioa.github.io/caxias/bruna-vargas/
 
 Para atualizar depois de editar `sites/`, rode `.\publicar.ps1` — ele espelha a pasta `sites/`
 no repositório público e faz o push (o Pages reconstrói em ~1 minuto).
