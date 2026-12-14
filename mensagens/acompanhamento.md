@@ -91,7 +91,7 @@ Atualize a coluna conforme a conversa andar.
 - **Dados confirmados:** 5,0 no Google (39 avaliações) · Av. Rio Branco, 425 — 3º andar — Shopping Bourbon — São Pelegrino · IG [@beautybykennia](https://www.instagram.com/beautybykennia/)
 - **Visual:** blush e ameixa; hero em duas colunas, faixa animada e cards de serviço
 - **Serviços na página:** manicure russa, blindagem, esmaltação em gel, nail design
-- **Observação:** link do perfil `wa.me/message/JZMWIESRZONVP1`; número 99674-7044 confirmado no Google. Horário não confirmado.
+- **Observação:** link do perfil `wa.me/message/JZMWIESRZONVP1`; número 99674-7044 confirmado no Google. Horário não confirmado. A capa usa uma foto da estação de atendimento tirada do próprio perfil (a marca "Estilo Russa" fica disponível no feed).
 
 ## 8. Thaís Lopes | Alongamento de unhas — (54) 99154-8208
 
