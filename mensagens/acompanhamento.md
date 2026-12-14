@@ -109,7 +109,7 @@ Atualize a coluna conforme a conversa andar.
 - **Pasta:** `sites/barbearia-hentoni/`
 - **Mensagem pronta:** `mensagens/sequencia-de-venda.md` §9 e `abordagem-whatsapp.md` §9
 - **Dados confirmados:** 4,9 no Google (35 avaliações) · R. Luiz Antunes, 791 — Sala 106 — Panazzolo (Authentic Condomínio Clube) · IG [@barbearia_hentonivargascabral](https://www.instagram.com/barbearia_hentonivargascabral/)
-- **Visual:** preto carvão e dourado; tipografia condensada, hero com foto de fundo e galeria em mosaico
+- **Visual:** papel, tinta e ferrugem; tipografia serifada, hero em duas colunas, serviços em lista e galeria em quatro quadros
 - **Serviços na página:** corte masculino, barba, corte + barba, acabamento
 - **Observação:** o WhatsApp foi confirmado no Linktree do próprio negócio (`wa.me/5554981583830`). A bio cita ter–sex, mas o horário completo não foi confirmado — a página usa "hora marcada".
 
